@@ -1,0 +1,104 @@
+
+/* Navigation bar outer container */
+.NavBar.navbar {
+  padding: 0;
+  background-color: var(--navbar-color) !important;
+  max-width: var(--page-max-width);
+  top: 125px !important;
+  margin-left: auto;
+  margin-right: auto;
+  position: absolute;
+}
+
+/* Navigation bar inner elements, allows for custom alignment/layout */
+div.NavBarContents {
+  background-color: var(--navbar-color) !important;
+  width: unset !important;
+}
+
+div.UserName {
+  display: none;
+}
+
+.AddPageButton {
+  right:-15px !important;
+}
+
+/* Navbar dropdown button */
+.navbar .navbar-toggler {
+  border-color: white;
+  background-color: white;
+  margin-bottom: 10px;
+  position: absolute;
+  top: -35px;
+}
+
+.navbar .navbar-toggler.collapsed {
+  background-color: var(--navbar-color)
+}
+
+.navbar-toggler.collapsed .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(37, 161, 218, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* Navbar dropdown submenus */
+.navbar .dropdown-menu {
+
+}
+
+/* Active page in dropdowns */
+a.dropdown-item.active {
+
+}
+
+/* Navbar dropdown hover */
+.navbar .dropdown-item:hover {
+
+}
+
+/* Navbar navigation links */
+.navbar .navbar-nav .nav-link {
+  font-size: calc(10pt + 1cqw);
+  text-shadow: 1px 1px 1px #000;
+  color: var(--navbar-color-light);
+  margin: 0 clamp(4px, 1cqw, 8px);
+  white-space: nowrap;
+}
+
+/* Navbar current page in navigation links */
+.navbar .navbar-brand.active,
+.navbar .navbar-nav .nav-link.active,
+.navbar .navbar-nav .nav-link.show {
+  color: white;
+}
+
+/* Navbar link hover */
+a.NavLink.nav-link:hover {
+  color: white;
+}
+
+/* bootstrap xs width */
+@media (max-width: 575px) {
+  :root {
+    --navbar-height: 0;
+  }
+
+  div.NavBarContents {
+    width: 100dvw !important;
+    padding-top: 10px;
+  }
+}
+/* bootstrap xs width */
+@media (min-width:576px) {
+  div.UserMenu {
+    padding-left: 5px;
+  }
+}

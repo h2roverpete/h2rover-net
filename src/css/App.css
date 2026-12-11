@@ -1,0 +1,138 @@
+:root {
+  --navbar-height: 50px; /* height of navigation bar, for positioning scrollable page content below */
+  --page-max-width: 768px; /* variable for max width of page content and navigation */
+  --breadcrumb-delimiter: "»"; /* Inserted between navigation levels in breadcrumb display */
+  --page-background-color: white; /* page content background */
+  --navbar-color-light: #bbddff;
+  --navbar-color: rgb(79, 123, 186);
+  --highlight-color: rgb(79, 123, 186);
+}
+
+div.Site {
+  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+}
+
+.Logo {
+  margin: 20px 0 var(--navbar-height) 0;
+  flex-grow: 0;
+}
+
+div.PageContainer {
+  background-color: white;
+  border-radius: 20px;
+  box-shadow: 2px 2px 8px #00000044;
+  display: flex;
+  height: 100%;
+  width: 100%;
+  max-width: var(--page-max-width);
+  position: relative;
+  overflow: hidden;
+}
+
+div.Page {
+  padding-top: 0 !important; /* remove nav bar gap */
+}
+
+/* Main title */
+h1.PageTitle {
+  color: var(--highlight-color);
+  font-size: 20pt;
+  margin-bottom: 10px;
+}
+
+/* Subheads */
+h2.SectionTitle {
+  font-size: 16pt;
+  color: var(--highlight-color);
+}
+
+.SectionText {
+  margin-bottom: 20px;
+}
+
+.SectionText {
+  line-height: 180%;
+}
+
+.SectionText li {
+}
+
+
+
+.PageContent a,
+.PageContent a:active,
+.PageContent a:visited {
+  color: var(--highlight-color);
+  text-decoration: none;
+}
+
+.PageContent a:hover {
+  color: var(--highlight-color);
+  text-decoration: underline;
+}
+
+/* Uncontained list items need margin correction */
+li {
+  margin-left: 10px;
+}
+
+ul {
+  margin-left: -20px;
+}
+
+ol {
+  margin-left: -20px;
+}
+
+/* Next / previous page links */
+.PageNavigation .nav-link {
+  color: var(--highlight-color);
+  font-size: var(--bs-body-font-size);
+  border-radius: 5px;
+}
+
+/* Next / previous page hover */
+.PageNavigation .nav-link:hover {
+  color: var(--bs-light);
+  background-color: var(--highlight-color) !important;
+}
+
+.Editor button.btn.btn-primary,
+.UserInput button.btn.btn-primary {
+  background-color: var(--highlight-color) !important;
+  border: none;
+}
+
+/* bootstrap xs width */
+@media (max-width: 575px) {
+  div.PageContainer {
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .Logo {
+    margin-bottom: 18px;
+  }
+}
+
+/* bootstrap sm width */
+@media (min-width: 576px) {
+  div.Site {
+    padding: 0 20px 20px 20px !important;
+  }
+
+}
+
+/* bootstrap md width */
+@media (min-width: 768px) {
+
+}
+
+/* bootstrap lg width */
+@media (min-width: 960px) {
+
+}
+
+/* bootstrap xl width */
+@media (min-width: 1140px) {
+
+}

@@ -10,6 +10,7 @@ import Logo from "framework/ui/content/Logo";
 import logo from "./assets/logo.png"
 import PageNavigation from "framework/ui/content/PageNavigation";
 import PageSwiper from "framework/ui/content/PageSwiper";
+import './css/App.css'
 
 /**
  * @typedef MyPageProps
@@ -28,8 +29,8 @@ export default function MyPage(props) {
   return (<>
     <Head/>
     <Logo src={logo}/>
-    <NavBar expand={'sm'}/>
-    <div className={`PageArea`}>
+    <NavBar expand={'sm'} fixed={'false'}/>
+    <div className={'PageContainer'}>
       <PageSwiper {...props} >
         <PageContent>
           <Breadcrumbs/>
@@ -37,8 +38,7 @@ export default function MyPage(props) {
           <PageSections/>
         </PageContent>
       </PageSwiper>
+      <PageNavigation/>
     </div>
-    <PageNavigation/>
-  </>)
-    ;
+  </>);
 }
