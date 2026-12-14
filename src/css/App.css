@@ -77,15 +77,15 @@ h2.SectionTitle {
 }
 
 /* Uncontained list items need margin correction */
-li {
+div.SectionText li {
   margin-left: 10px;
 }
 
-ul {
+div.SectionText ul {
   margin-left: -20px;
 }
 
-ol {
+div.SectionText ol {
   margin-left: -20px;
 }
 
