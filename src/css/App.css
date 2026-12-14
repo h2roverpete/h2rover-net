@@ -6,6 +6,10 @@
   --navbar-color-light: #bbddff;
   --navbar-color: rgb(64, 124, 191);
   --highlight-color: rgb(79, 123, 186);
+  --page-background-color-dark: #cbd1a8; /* page content secondary background color */
+  --site-font-family: "Trebuchet MS", Arial, Helvetica, sans-serif; /* main font */
+  --site-color: var(--bs-body-color); /* body content color */
+  --page-content-link-color: rgb(79, 123, 186); /* links in content */
 }
 
 div.Site {
