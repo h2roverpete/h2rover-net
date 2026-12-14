@@ -2,7 +2,7 @@
 /* Navigation bar outer container */
 .NavBar.navbar {
   padding: 0;
-  background-color: var(--navbar-color) !important;
+  background-color: transparent !important;
   max-width: var(--page-max-width);
   top: 125px !important;
   margin-left: auto;
@@ -12,7 +12,6 @@
 
 /* Navigation bar inner elements, allows for custom alignment/layout */
 div.NavBarContents {
-  background-color: var(--navbar-color) !important;
   width: unset !important;
 }
 
@@ -66,7 +65,7 @@ a.dropdown-item.active {
 
 /* Navbar navigation links */
 .navbar .navbar-nav .nav-link {
-  font-size: calc(10pt + 1cqw);
+  font-size: 1.3rem;
   text-shadow: 1px 1px 1px #000;
   color: var(--navbar-color-light);
   margin: 0 clamp(4px, 1cqw, 8px);
@@ -92,6 +91,7 @@ a.NavLink.nav-link:hover {
   }
 
   div.NavBarContents {
+    background-color: var(--navbar-color) !important;
     width: 100dvw !important;
     padding-top: 10px;
   }
