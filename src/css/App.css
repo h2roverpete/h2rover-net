@@ -1,28 +1,39 @@
 :root {
+  /* framework display variables */
   --navbar-height: 50px; /* height of navigation bar, for positioning scrollable page content below */
   --page-max-width: 768px; /* variable for max width of page content and navigation */
   --breadcrumb-delimiter: "»"; /* Inserted between navigation levels in breadcrumb display */
-  --page-background-color: white; /* page content background */
+  --page-background-color: white; /* background of Page div and user input dropdowns */
+
+  /* custom navbar */
   --navbar-color-light: #bbddff;
   --navbar-color: rgb(64, 124, 191);
-  --highlight-color: rgb(79, 123, 186);
-  --page-background-color-dark: #cbd1a8; /* page content secondary background color */
-  --site-font-family: "Trebuchet MS", Arial, Helvetica, sans-serif; /* main font */
-  --site-color: var(--bs-body-color); /* body content color */
-  --page-content-link-color: rgb(79, 123, 186); /* links in content */
+
+  /* override bootstrap variables */
+  --bs-body-color: var(--bs-body-color) !important; /* body text color */
+  --bs-body-font-family: "Trebuchet MS", Arial, Helvetica, sans-serif !important; /* main font */
+  --bs-heading-color: rgb(79, 123, 186) !important; /* heading color */
+  --bs-link-color: rgb(79, 123, 186) !important; /* links in content */
+  --bs-link-color-rgb: 79, 123, 186 !important; /* links in content */
+  --link-hover-color: rgb(39, 161, 218) !important; /* custom variable for hover over links in content */
 }
 
-div.Site {
-  font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
-}
 
 .Logo {
   margin: 20px 0 var(--navbar-height) 0;
   flex-grow: 0;
 }
 
+/* make form buttons match site colors */
+.form-check-input:checked,
+.btn.btn-primary {
+  background-color: var(--bs-link-color) !important;
+  border-color: var(--bs-link-color) !important;
+}
+
+/* custom rounded corner div for page content */
 div.PageContainer {
-  background-color: white;
+  background-color: var(--page-background-color);
   border-radius: 20px;
   box-shadow: 2px 2px 8px #00000044;
   display: flex;
@@ -40,40 +51,16 @@ div.Page {
 
 /* Main title */
 h1.PageTitle {
-  color: var(--highlight-color);
   font-size: 1.6rem !important;
-  margin-bottom: 10px;
 }
 
 /* Subheads */
 h2.SectionTitle {
   font-size: 1.2rem !important;
-  color: var(--highlight-color);
-}
-
-.SectionText {
-  margin-bottom: 20px;
 }
 
 .SectionText {
   line-height: 180%;
-}
-
-.SectionText li {
-}
-
-
-
-.PageContent a,
-.PageContent a:active,
-.PageContent a:visited {
-  color: var(--highlight-color);
-  text-decoration: none;
-}
-
-.PageContent a:hover {
-  color: var(--highlight-color);
-  text-decoration: underline;
 }
 
 /* Uncontained list items need margin correction */
@@ -91,21 +78,7 @@ div.SectionText ol {
 
 /* Next / previous page links */
 .PageNavigation .nav-link {
-  color: var(--highlight-color);
-  font-size: var(--bs-body-font-size);
   border-radius: 5px;
-}
-
-/* Next / previous page hover */
-.PageNavigation .nav-link:hover {
-  color: var(--bs-light);
-  background-color: var(--highlight-color) !important;
-}
-
-.Editor button.btn.btn-primary,
-.UserInput button.btn.btn-primary {
-  background-color: var(--highlight-color) !important;
-  border: none;
 }
 
 /* bootstrap xs width */
@@ -114,6 +87,7 @@ div.SectionText ol {
     border-radius: 0;
     box-shadow: none;
   }
+
   .Logo {
     margin-bottom: 18px;
   }

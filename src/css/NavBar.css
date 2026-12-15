@@ -19,8 +19,9 @@ div.UserName {
   display: none;
 }
 
+
 .AddPageButton {
-  right:-15px !important;
+  right:-80px !important;
 }
 
 /* Navbar dropdown button */
@@ -50,17 +51,22 @@ div.UserName {
 
 /* Navbar dropdown submenus */
 .navbar .dropdown-menu {
-
+  background-color: var(--navbar-color);
+  color: var(--navbar-color-light) !important;
+  border-color: var(--navbar-color) !important;
+  text-shadow: 1px 1px 0 #000;
 }
 
 /* Active page in dropdowns */
-a.dropdown-item.active {
-
+.navbar .dropdown-item.active {
+  color: white !important;
+  background-color: var(--navbar-color);
 }
 
 /* Navbar dropdown hover */
 .navbar .dropdown-item:hover {
-
+  color: white;
+  background-color: transparent !important;
 }
 
 /* Navbar navigation links */
@@ -70,6 +76,10 @@ a.dropdown-item.active {
   color: var(--navbar-color-light);
   margin: 0 clamp(4px, 1cqw, 8px);
   white-space: nowrap;
+}
+
+.UserMenu svg {
+  filter: drop-shadow(1px 1px 0 #000);
 }
 
 /* Navbar current page in navigation links */
@@ -94,6 +104,13 @@ a.NavLink.nav-link:hover {
     background-color: var(--navbar-color) !important;
     width: 100dvw !important;
     padding-top: 10px;
+  }
+}
+@media (max-width: 575px) {
+  .AddPageButton {
+    top: unset !important;
+    bottom: -42px !important;
+    left:40px !important;
   }
 }
 /* bootstrap xs width */
