@@ -24,6 +24,10 @@
   flex-grow: 0;
 }
 
+.PageLoading {
+  color: var(--bs-heading-color) !important;
+}
+
 /* make form buttons match site colors */
 .form-check-input:checked,
 .btn.btn-primary {
